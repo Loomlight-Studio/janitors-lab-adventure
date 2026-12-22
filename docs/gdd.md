@@ -60,3 +60,92 @@ Previously visited rooms may offer new opportunities after the player finds new 
 The main goal is to reach the surface.
 
 ## Game Mechanics
+
+### Movements
+
+The player moves between connected rooms and floors typing actions to the terminal.
+
+### Exploration
+
+The player examines rooms, objeects and the environment to discover items, information and hidden paths.
+
+### Inventory
+
+The player can collect, carry, and use items.
+
+### Item-based progression
+
+Items and tools unlock new areas and provide new ways to interact with the environment.
+
+### Interaction
+
+The player can interact with objects, doors, equipment, and ohe elements of the envionment.
+
+### NPCs
+
+The player can meet and talk to other survirors.
+
+### Enemies
+
+The player encounters mutated creatures throughout the facility.
+
+### Survival
+
+The player must overcome environmental dangers and survive enemy encounters.
+
+## World Design
+
+The facility consists of multiple floors with interconnected rooms, hidden areas and locked paths.
+
+The player gradually unlocks new areas by finding items, using tools, and interacting with the environment.
+
+Previously visited areas may contain secrets and new paths.
+
+### Level B7
+
+The lowest known floor of the research facility.
+
+The player starts here after the accident.
+
+#### Storage room
+
+The player's starting room.
+
+**Room Description**:
+
+A sall room filled with cleaning upplies and worn equipment.
+Your cleaning cart stands beside a shelf.
+A dim emergency light flickers above the door.
+
+**Exits**:
+
+- North: Service Hall
+
+#### Service Hall
+
+A corridor connecing the storage room and the elevator hall.
+
+**Room Description**:
+
+A narrow concrete corridor. The ventilation has stopped,
+and the air feels unusually warm.
+Somewhere behind the walls, you hear a faint metallic noise.
+
+**Exits**:
+
+- South: Storage Room
+- East: Elevator Hall
+
+#### Elevator Hall
+
+A room containing an elevator that connects different floors.
+
+**Room Description**:
+
+Heavy elevator doors stand closed.
+The control panel is dark.
+The floor indicator still reads B7.
+
+**Exits**:
+
+- West: Service Hall
