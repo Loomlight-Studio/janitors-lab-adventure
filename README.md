@@ -44,6 +44,13 @@ uv run main.py
 
 - [Game Design Document](docs/gdd.md)
 
+## License
+
+- Source code: MIT License.
+- Game content: All Rights Reserved.
+
+See [LICENSE](LICENSE) for details.
+
 ## Studio
 
 Loomlight Studio
