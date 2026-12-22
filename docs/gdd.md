@@ -149,3 +149,26 @@ The floor indicator still reads B7.
 **Exits**:
 
 - West: Service Hall
+
+## Player Commands
+
+The player interacts with the game by entering text commands.
+Commands support full names and short aliases.
+
+| Command | Alias | Action |
+| --- | --- | --- |
+| north | n | Move north |
+| south | s | Move south |
+| east | e | Move east |
+| west | w | Move west |
+| look | l | View the current room |
+| help | h | Show available commands |
+| quit | q | Exit the game |
+
+### Command rules
+
+- Command are case-insensitive.
+- Invalid commands display and error message.
+- Unavailable movement does not change the player's location.
+- The game displays room information after successful movement.
+- The player can quit at any time.
